@@ -1,0 +1,15 @@
+D:\Paradaya\latihan-agecalculator\bin\Debug\net9.0\latihan-agecalculator.exe
+D:\Paradaya\latihan-agecalculator\bin\Debug\net9.0\latihan-agecalculator.deps.json
+D:\Paradaya\latihan-agecalculator\bin\Debug\net9.0\latihan-agecalculator.runtimeconfig.json
+D:\Paradaya\latihan-agecalculator\bin\Debug\net9.0\latihan-agecalculator.dll
+D:\Paradaya\latihan-agecalculator\bin\Debug\net9.0\latihan-agecalculator.pdb
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.AssemblyInfoInputs.cache
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.AssemblyInfo.cs
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.csproj.CoreCompileInputs.cache
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.sourcelink.json
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.dll
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\refint\latihan-agecalculator.dll
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.pdb
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\latihan-agecalculator.genruntimeconfig.cache
+D:\Paradaya\latihan-agecalculator\obj\Debug\net9.0\ref\latihan-agecalculator.dll
